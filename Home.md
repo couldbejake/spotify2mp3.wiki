@@ -1,0 +1,1 @@
+WIP, please see https://github.com/couldbejake/spotify2mp3 for simple usage.
